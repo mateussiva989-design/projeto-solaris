@@ -1,8 +1,8 @@
 # Solaris — Energia Solar
 
-Projeto web educativo e interativo sobre energia solar, tecnologia e sustentabilidade.
+Projeto web feito por mim e meus colegas como projeto final do 3 ano em ADS, um projeto educativo e interativo sobre energia solar, tecnologia e sustentabilidade.
 
-A Solaris reúne conteúdos explicativos e recursos de navegação para apresentar como a energia solar funciona, suas tecnologias, aplicações no Brasil e possibilidades profissionais relacionadas ao setor.
+A Solaris reúne conteúdos explicativos e recursos de navegação para apresentar como a energia solar funciona, suas tecnologias, aplicações no Brasil e possibilidades profissionais relacionadas ao setor, uma empresa Fictícia criada pelos terceiros anos tecnicos de ADS E ADM
 
 ## Site publicado
 
