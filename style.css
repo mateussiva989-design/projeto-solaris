@@ -672,12 +672,15 @@ strong {
 }
 
 .hero h1 {
+    width: 100%;
+    min-width: 0;
     max-width: 930px;
     color: var(--branco);
     text-shadow: 0 10px 40px rgba(0,0,0,.2);
 }
 
 .hero-description {
+    width: 100%;
     max-width: 740px;
     margin-top: 28px;
     color: rgba(255,255,255,.82);
