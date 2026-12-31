@@ -4,6 +4,10 @@ Projeto web educativo e interativo sobre energia solar, tecnologia e sustentabil
 
 A Solaris reúne conteúdos explicativos e recursos de navegação para apresentar como a energia solar funciona, suas tecnologias, aplicações no Brasil e possibilidades profissionais relacionadas ao setor.
 
+## Site publicado
+
+[Acesse o site Solaris](https://mateussiva989-design.github.io/projeto-solaris/)
+
 ## Visão geral
 
 O projeto foi desenvolvido como uma experiência digital responsiva, com identidade visual própria e organização em páginas e componentes.
