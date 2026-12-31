@@ -1,67 +1,88 @@
 # Solaris — Energia Solar
 
-Projeto web educativo e interativo sobre energia solar, tecnologia e sustentabilidade.
+Projeto web educativo e interativo sobre energia solar, tecnologias fotovoltaicas, sustentabilidade e aplicações no Brasil.
 
-A Solaris reúne conteúdos explicativos e recursos de navegação para apresentar como a energia solar funciona, suas tecnologias, aplicações no Brasil e possibilidades profissionais relacionadas ao setor.
+**Site publicado:** [Acesse o Solaris](https://mateussiva989-design.github.io/projeto-solaris/)
 
-## Site publicado
+## Capturas
 
-[Acesse o site Solaris](https://mateussiva989-design.github.io/projeto-solaris/)
+![Página inicial do Solaris em viewport compacto](docs/screenshots/home.png)
 
-## Visão geral
+![Simulador interativo de geração solar](docs/screenshots/simulador.png)
 
-O projeto foi desenvolvido como uma experiência digital responsiva, com identidade visual própria e organização em páginas e componentes.
+## O projeto
 
-### Recursos presentes
+A Solaris reúne conteúdo explicativo e interações para apresentar energia solar. A página inclui navegação por temas, carrossel, comparação de sistemas, simulador didático de geração, dados de referência do Brasil e formulário de contato.
 
-- Página principal com apresentação do projeto.
-- Navegação por seções temáticas.
-- Carrossel de conteúdo.
-- Alternância entre tema claro e escuro.
-- Conteúdos sobre energia solar, tecnologias, sistemas, sustentabilidade, aplicações e profissões.
-- Área administrativa separada, com autenticação via Supabase e operações protegidas por políticas de acesso no banco de dados.
+## Recursos
+
+- Layout responsivo com modo claro e escuro.
+- Carrossel com navegação e pausa.
+- Simulador com controles de irradiação, temperatura, sombreamento, orientação, sujeira e eficiência.
+- Gráfico histórico de energia solar no Brasil, com dados de referência locais quando a API não responde.
+- Área administrativa separada para conteúdo e mensagens; depende da integração Supabase.
 
 ## Tecnologias
 
-- HTML5
+- HTML5 semântico
 - CSS3
 - JavaScript
-- Supabase (autenticação e integração com dados)
+- Supabase para autenticação e acesso a dados
+- GitHub Actions e GitHub Pages para publicação
 
-## Estrutura do projeto
+## Executar localmente
+
+Não há etapa de build. Com Python 3 instalado, execute na raiz do repositório:
+
+```powershell
+py -m http.server 8000
+```
+
+Em macOS ou Linux, use `python3 -m http.server 8000`. Depois abra <http://localhost:8000>.
+
+## Estrutura
 
 ```text
 projeto-solaris/
-├── index.html
-├── style.css
-├── script.js
+├── .github/
+│   └── workflows/
+│       ├── quality.yml
+│       └── static.yml
+├── .gitignore
 ├── admin/
-│   ├── index.html
 │   ├── admin.css
-│   └── admin.js
-└── imagens/
-    └── arquivos visuais do projeto
+│   ├── admin.js
+│   └── index.html
+├── docs/
+│   └── screenshots/
+│       ├── home.png
+│       └── simulador.png
+├── imagens/             Imagens e identidade visual
+├── index.html
+├── README.md
+├── script.js
+└── style.css
 ```
 
-## Como visualizar
+## Conceitos demonstrados
 
-1. Acesse o repositório e abra o arquivo `index.html`, ou clone o projeto:
-   ```bash
-   git clone https://github.com/mateussiva989-design/projeto-solaris.git
-   cd projeto-solaris
-   ```
-2. Abra `index.html` no navegador. Para uma experiência local mais consistente, utilize uma extensão/servidor de desenvolvimento que sirva os arquivos pela web.
+- Estruturação semântica e recursos de acessibilidade em HTML.
+- Layout responsivo, temas claro/escuro e componentes em CSS.
+- Interações e estado no navegador com JavaScript.
+- Consultas e autenticação Supabase previstas na aplicação; a conexão atual ainda precisa ser validada.
+
+## Status da integração
+
+O site está publicado no GitHub Pages e o conteúdo estático permanece acessível. Durante a configuração, o endpoint Supabase apresentou erro de resolução DNS (`ERR_NAME_NOT_RESOLVED`). Os dados de referência têm fallback local; formulário, analytics e painel administrativo dependem do Supabase e podem não responder até a conexão normalizar. A saúde do backend ainda não foi confirmada.
+
+## Sobre o autor
+
+Ingressarei na graduação em Engenharia de Software em 2027. Este repositório faz parte do meu portfólio para estágios em TI.
 
 ## Segurança
 
-A pasta `admin/` contém a interface de administração. O acesso administrativo depende da autenticação e das regras de segurança configuradas no Supabase. A chave publishable usada no cliente não deve ser confundida com uma chave secreta; chaves secretas ou `service_role` nunca devem ser publicadas no navegador. Não compartilhe credenciais de administrador.
-
-## Objetivo do projeto
-
-Explorar o desenvolvimento de uma aplicação web com estruturação de conteúdo, interface responsiva, interações em JavaScript e integração com um serviço de backend.
+A chave `publishable` usada no navegador é pública por definição e deve estar protegida por políticas RLS no Supabase. Chaves secretas e `service_role` não devem ser publicadas no cliente.
 
 ---
 
 Desenvolvido por **Mateus Nolasco Silva**.
-
-[Ver repositório no GitHub](https://github.com/mateussiva989-design/projeto-solaris)
